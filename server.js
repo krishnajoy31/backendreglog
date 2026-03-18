@@ -1,7 +1,7 @@
 import express from "express";
 import dotenv from "dotenv";
 import mongoose from "mongoose";
-import router from "./routes/route.js";
+import indexRouter from "./routes/route.js";
 
 dotenv.config();
 
@@ -22,7 +22,7 @@ db.then(() => {
 
 // Routes
 
-app.use('/create',router );
+app.use('/create',indexRouter );
 
 app.listen(PORT, () => {
   console.log(`Server is running on port http://localhost:3${PORT}`);
